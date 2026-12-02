@@ -1,11 +1,12 @@
 ---
 date: 2026-11-06
+date-modified: 2026-12-02
 description: "A language model guessed a member's party from one floor speech, Congress by Congress from 1995 to 2026. Accuracy rose through 2016; since then I could not tell whether it is still rising."
 ---
 
-# Can a Language Model Hear Polarization?
+# Can a Language Model Measure Polarization in Congress?
 
-*Testing how well one floor speech gives away a member of Congress's party, in each Congress from 1995 to 2026, and how well speeches predict the way members vote.*
+*Testing how well one floor speech reveals a member of Congress's party, in each Congress from 1995 to 2026, and how well speeches predict the way members vote.*
 
 On 3 November 2026, Democrats won control of both the House and the Senate ([Associated Press via PBS News, 4 November 2026](https://www.pbs.org/newshour/politics/democrats-win-control-of-the-u-s-house)). After every election I hear that the two parties now use very different language. I wanted to see whether the difference in how they speak can be measured, and whether it has kept growing in the last ten years.
 
@@ -13,7 +14,7 @@ There is a well-known way to measure it. Economists Matthew Gentzkow, Jesse Shap
 
 ## What I found
 
-1. **A single speech gives away the speaker's party more often than it did in the 1990s.** The language model guessed the party correctly for about 70% of test speeches in the 104th–106th Congresses (1995–2000) and about 82% in the 117th–119th (2021–2026). Congress by Congress, its accuracy rose and fell with the distance between the parties in roll-call votes (rank correlation 0.86).
+1. **A single speech reveals the speaker's party more often than it did in the 1990s.** The language model guessed the party correctly for about 70% of test speeches in the 104th–106th Congresses (1995–2000) and about 82% in the 117th–119th (2021–2026). Congress by Congress, its accuracy rose and fell with the distance between the parties in roll-call votes (rank correlation 0.86).
 2. **Since 2017, I could not tell whether it is still rising.** The trend over the five Congresses since 2017 was +0.2 percentage points per Congress, with a 95% range from −0.7 to +1.1. Over 1995–2016 the same measure was +1.0 points per Congress (0.7 to 1.3).
 3. **The language model was only slightly better than counting words.** A simple model that counts words and two-word phrases was on average 1.3 percentage points less accurate (95% range 0.7 to 1.9), and it was more accurate in 3 of the 16 Congresses. Both models show the same rise.
 4. **The change of data source does not explain the rise.** For 1995–2016 I ran the word-count model on my own copy of the speeches and on the copy used in the earlier study. The two gave matching accuracies in 10 of 11 Congresses.
@@ -74,7 +75,7 @@ The bottom panel shows the gap between the parties in roll-call votes. It grew i
 
 ## 5. Since 2017
 
-The main question was whether accuracy kept rising after the earlier study's data end. Over the five Congresses from 2017 to 2026, the language model's accuracy went 80.9%, 83.3%, 82.3%, 78.2%, and 84.6%. A straight line through them rises by 0.2 percentage points per Congress, and the 95% range runs from −0.7 to +1.1. So the data allow a small decline, no change, or a rise similar to the earlier period. Over 1995–2016 the same line rose by 1.0 point per Congress (0.7 to 1.3), and the word-count model gives the same picture in both periods.
+The main question was whether accuracy kept rising after the earlier study's data end. Over the five Congresses from 2017 to 2026, the language model's accuracy went 80.9%, 83.3%, 82.3%, 78.2%, and 84.6%. A straight line through them rises by 0.2 percentage points per Congress, and the 95% range runs from −0.7 to +1.1. So the data allow a small decline, no change, or a rise similar to the earlier period. Over 1995–2016 the same line rose by 1.0 point per Congress (0.7 to 1.3), and the word-count model gives the same result in both periods.
 
 What the data do show is that accuracy has not gone back down. Every Congress since 2017 is above every Congress before 2009.
 
@@ -130,7 +131,7 @@ So a member's speeches carry much more information about which party they are in
 
 ## 10. What I take from this
 
-One floor speech gives away the speaker's party much more often than it did in the 1990s, about 82% of the time in the last three Congresses against about 70% in the first three. That rise followed the growing gap between the parties' votes, it appears in a simple word count as well as in a modern language model, and it does not come from the change of data source. Since 2017 the accuracy has stayed at its new level, and five Congresses are too few to say whether it is still rising.
+One floor speech reveals the speaker's party much more often than it did in the 1990s, about 82% of the time in the last three Congresses against about 70% in the first three. That rise followed the growing gap between the parties' votes, it appears in a simple word count as well as in a modern language model, and it does not come from the change of data source. Since 2017 the accuracy has stayed at its new level, and five Congresses are too few to say whether it is still rising.
 
 The speech-and-votes result was the one I found most useful. Averaged over a Congress, a member's floor speeches predicted which party's side of the scale they vote on much better than their place within their own party. In that sense, the speeches sound more like the party than like the member's own voting record.
 
